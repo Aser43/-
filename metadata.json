@@ -1,0 +1,8 @@
+{
+  "name": "نية — Niyyah Study Studio",
+  "description": "تطبيق بومودورو عربي تفاعلي للمذاكرة والتركيز مع رفيق دراسة، غرفة قابلة للتزيين، 70 عنصراً للحرف، رسالة مخفية، ومساعد ذكي متكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
